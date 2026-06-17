@@ -2,13 +2,13 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:      #EFEDE7;
-  --surface: #E7E4DD;
+  --bg:      #F1EFEA;
+  --surface: #E8E5DF;
   --dark:    #191919;
   --navy:    #111D27;
   --accent:  #C8001A;
   --accent-d:#A50016;
-  --muted:   #686868;
+  --muted:   #555555;
   --border:  #E1DED9;
   --white:   #ffffff;
   --font-d:  'Barlow Condensed', sans-serif;

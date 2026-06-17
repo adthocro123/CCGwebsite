@@ -2,8 +2,8 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --bg:      #FAFAF8;
-  --surface: #F2F0EC;
+  --bg:      #EFEDE7;
+  --surface: #E7E4DD;
   --dark:    #191919;
   --navy:    #111D27;
   --accent:  #C8001A;
@@ -46,7 +46,7 @@ body {
 /* ── NAV ─────────────────────────────── */
 nav {
   position: sticky; top: 0; z-index: 200;
-  background: rgba(255,255,255,0.85);
+  background: rgba(243,241,235,0.88);
   backdrop-filter: saturate(180%) blur(12px);
   -webkit-backdrop-filter: saturate(180%) blur(12px);
   border-bottom: 1px solid var(--border);
@@ -217,7 +217,7 @@ nav.scrolled { box-shadow: 0 6px 30px rgba(0,0,0,0.07); height: 56px; }
 
 .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
 .feature-cell { background: var(--bg); padding: 1.7rem; transition: background 0.25s, transform 0.25s; }
-.feature-cell:hover { background: var(--white); }
+.feature-cell:hover { background: #F6F4EF; }
 .feature-cell .ico { width: 30px; height: 30px; margin-bottom: 0.8rem; color: var(--accent); }
 .feature-cell h4 {
   font-family: var(--font-d); font-weight: 700; font-size: 1.1rem; text-transform: uppercase;
@@ -302,7 +302,7 @@ nav.scrolled { box-shadow: 0 6px 30px rgba(0,0,0,0.07); height: 56px; }
 .amenities { border-bottom: 1px solid var(--border); background: var(--surface); }
 .amen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); margin-top: 3rem; border: 1px solid var(--border); }
 .amen-cell { background: var(--bg); padding: 2.1rem; position: relative; transition: background 0.25s; }
-.amen-cell:hover { background: var(--white); }
+.amen-cell:hover { background: #F6F4EF; }
 .amen-cell::before {
   content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent);
   transform: scaleX(0); transform-origin: left; transition: transform 0.3s var(--ease);
